@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "de.piino.nodus",
+      "sha256_cert_fingerprints": [
+        "89:52:CF:D8:D8:DA:C0:4A:3E:27:FC:3F:D9:24:A6:EC:3E:DF:3D:4D:CC:39:BE:0F:80:B7:73:4A:C7:B1:C2:F4",
+        "A0:D8:BC:92:A7:0C:7E:E2:C9:B7:9A:E2:C7:0C:1A:FF:37:01:A9:D9:6A:D1:2F:B0:CA:E8:79:24:F1:E8:8B:4D"
+      ]
+    }
+  }
+]
