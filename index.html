@@ -146,7 +146,19 @@ r.setAttribute('data-lang',l);r.setAttribute('lang',l);})();
       <article class="product reveal" style="--p: var(--nodus);">
         <div>
           <div class="cluster" style="gap: 14px;">
-            <img class="app-icon" src="nodus-app-icon.png" alt="Nodus" width="52" height="52">
+            <svg class="app-icon" viewBox="0 0 512 512" width="52" height="52" role="img" aria-label="Nodus">
+        <defs>
+          <radialGradient id="nodus-night" gradientUnits="userSpaceOnUse" cx="256" cy="256" r="360"><stop offset="0" stop-color="#10182A"/><stop offset="1" stop-color="#05080F"/></radialGradient>
+          <radialGradient id="nodus-green"><stop offset="0" stop-color="#10B981" stop-opacity="0.85"/><stop offset="0.25" stop-color="#10B981" stop-opacity="0.62"/><stop offset="0.45" stop-color="#10B981" stop-opacity="0.36"/><stop offset="0.65" stop-color="#10B981" stop-opacity="0.15"/><stop offset="0.83" stop-color="#10B981" stop-opacity="0.04"/><stop offset="1" stop-color="#10B981" stop-opacity="0"/></radialGradient>
+          <radialGradient id="nodus-orange"><stop offset="0" stop-color="#F59E0B" stop-opacity="0.85"/><stop offset="0.25" stop-color="#F59E0B" stop-opacity="0.62"/><stop offset="0.45" stop-color="#F59E0B" stop-opacity="0.36"/><stop offset="0.65" stop-color="#F59E0B" stop-opacity="0.15"/><stop offset="0.83" stop-color="#F59E0B" stop-opacity="0.04"/><stop offset="1" stop-color="#F59E0B" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="512" height="512" fill="url(#nodus-night)"/>
+        <path d="M152 360V152L360 360V152" fill="none" stroke="#fff" stroke-width="42" stroke-linejoin="round"/>
+        <g fill="#fff"><circle cx="152" cy="152" r="48"/><circle cx="360" cy="152" r="48"/><circle cx="152" cy="360" r="48"/><circle cx="360" cy="360" r="48"/></g>
+        <g fill="#070B14"><circle cx="152" cy="360" r="24"/><circle cx="360" cy="360" r="24"/><circle cx="152" cy="152" r="30"/><circle cx="360" cy="152" r="30"/></g>
+        <g><circle cx="152" cy="152" r="140" fill="url(#nodus-green)"/><circle cx="152" cy="152" r="30" fill="#10B981"/></g>
+        <g class="led-traffic"><circle cx="360" cy="152" r="140" fill="url(#nodus-orange)"/><circle cx="360" cy="152" r="30" fill="#F59E0B"/></g>
+      </svg>
             <span class="badge badge--live"><span class="dot"></span>Google Play</span>
           </div>
           <h2 style="margin-top: 20px;">Nodus</h2>
