@@ -525,6 +525,13 @@ section { position: relative; }
   box-shadow: var(--shadow);
 }
 .shots figcaption { margin-top: 11px; font-size: .8rem; color: var(--ink-3); line-height: 1.45; }
+.film { width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: var(--r); border: 1px solid var(--line); background: #0B1020; box-shadow: var(--shadow-lg); }
+.shots img { height: auto; }
+.tablet { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin: 24px 0; }
+.tablet figure { margin: 0; }
+.tablet img { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.tablet figcaption { margin-top: 12px; font-size: 14px; color: var(--ink-2); }
+@media (max-width: 800px) { .tablet { grid-template-columns: 1fr; } }
 .phone {
   border-radius: 26px;
   border: 1px solid var(--line);

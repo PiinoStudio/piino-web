@@ -1,8 +1,8 @@
 {
-  "versionCode": 140,
-  "versionName": "3.8.5-PRO",
+  "versionCode": 162,
+  "versionName": "3.15.0-PRO",
   "apkUrl": "",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=de.piino.nodus&pcampaignid=web_share",
-  "releaseNotes": "Nodus v3.8.5-PRO (vc140): Native Desktop-, Laptop- und Großbildschirm-Unterstützung für ChromeOS / PCs, optimiertes Fenster-Handling, verbesserte Switch-Topologie und Messberichte.",
+  "releaseNotes": "Nodus v3.15.0-PRO (vc162): Neuer Internet-Speedtest, Werkzeuge nach Verbindung sortiert, weniger Fehlwarnungen in der Paketanalyse.",
   "minSupportedVersionCode": 45
 }
