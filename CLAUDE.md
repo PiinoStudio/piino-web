@@ -26,3 +26,7 @@
 ```bash
 python3 -m http.server 8777
 ```
+
+## Zwischenspeicher
+
+Browser behalten `styles.css` und `app.js` bis zu vier Stunden. Nach jeder Änderung an einer der beiden Dateien die Nummer hinter `?v=` in **allen** HTML-Seiten erneuern, sonst sehen Besucher neue Seiten mit alter Gestaltung.
